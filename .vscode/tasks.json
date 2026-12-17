@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "PlatformIO: Build kitchen", "type": "shell", "command": "pio", "args": ["run", "-e", "kitchen"], "problemMatcher": []},
+    {"label": "PlatformIO: Build bathroom", "type": "shell", "command": "pio", "args": ["run", "-e", "bathroom"], "problemMatcher": []},
+    {"label": "PlatformIO: Build bedroom", "type": "shell", "command": "pio", "args": ["run", "-e", "bedroom"], "problemMatcher": []},
+    {"label": "PlatformIO: Build living room", "type": "shell", "command": "pio", "args": ["run", "-e", "living_room"], "problemMatcher": []}
+  ]
+}
+
